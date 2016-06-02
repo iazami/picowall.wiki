@@ -15,7 +15,7 @@ it is perfect for wallpaper and stock photography websites.
 
 #### Languages
 1. English
-2. Persian (fasri)
+2. Persian (Farsi)
 
 #### Notes
 
