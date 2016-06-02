@@ -41,7 +41,7 @@ You can expect it to work for the vast majority of your users, with some common-
 [Download the latest developer version](https://github.com/iazami/picowall/archive/master.zip) from GitHub, copy & paste it (or clone the repository) to `wp-content/plugins/` directory. Then activate it through WordPress managment.
 
 ## Translations
-Translations welcome! Translators name will credited in WordPress repository page.
+Translations welcome! Translators name will be credited in WordPress repository page.
 
 To translate the plugin:
 
