@@ -1,7 +1,7 @@
 ![PICOWALL](http://www.axgig.com/images/13284039721878765185.jpg)
 <br/><br/>
  With this plugin installed, you could resize images on the fly.
-just define size and the way that you want to resize and it's done.
+just define size and the way that you want to resize then it's done.
 it is perfect for wallpaper and stock photography websites.
 
 #### Features
