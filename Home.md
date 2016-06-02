@@ -5,7 +5,7 @@ just define size and the way that you want to resize then it's done.
 it is perfect for wallpaper and stock photography websites.
 
 #### Features
-* support different images formats. (PNG, JPG, JPEG, GIF)
+* support different image formats. (PNG, JPG, JPEG, GIF)
 * Intelligent sizing - No image distortion!
 * Resize by exact width/height. (exact)
 * Auto determine - let the script determine how to handle it. (auto)
