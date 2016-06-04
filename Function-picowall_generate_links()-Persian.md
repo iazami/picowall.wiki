@@ -1,7 +1,7 @@
 <p dir="rtl">این تابع تنظیمات مربوط به تغییر اندازه را دریافت و لینک دانلود را در به صورت تگ HTML&nbsp;برگشت می دهد.</p>
 <h2 dir="rtl">عملکرد</h2>
 ```
-<?php picowall($size,$option,$sep,$id); ?>
+<?php picowall_generate_links($size,$option,$sep,$id); ?>
 ```
 <p dir="rtl"><strong>$size - رشته - الزامی</strong><p>
 <p dir="rtl">در ساده ترین حالت می&zwnj;توان مقدار طول و عرض را به صورت یک رشته برای این پارامتر فرستاد.اما برای تغییر اندازه تصویر در چندین سایز مختلف باید&nbsp;<strong>&laquo;بلوک اندازه&raquo;</strong> تعریف شود.</p>
