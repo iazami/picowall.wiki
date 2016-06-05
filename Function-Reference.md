@@ -1,6 +1,6 @@
 ##Read In English
-* **picowall()**
-* **picowall_generate_links()**
+* **[picowall()] (https://github.com/iazami/picowall/wiki/Function-picowall())**
+* **[picowall_generate_links()] (https://github.com/iazami/picowall/wiki/Function-picowall_generate_links())**
 * **[shortcode] (https://github.com/iazami/picowall/wiki/shortcode)**
 
 ##به فارسی بخوانید
