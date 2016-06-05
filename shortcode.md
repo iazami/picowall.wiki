@@ -25,7 +25,7 @@ resize to exact width/height (multiple sizes)
 resize then crop the first one and then for other ones just resize to exact width/height and then separate the results with a dash (Advanced)
 
 ```
-picowall[size="800,600,crop|1920,1080|150,150" option="exact" sep="-"]
+[picowall size="800,600,crop|1920,1080|150,150" option="exact" sep="-"]
 ```
 ### Note
 
