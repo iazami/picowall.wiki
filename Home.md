@@ -1,7 +1,7 @@
 ![PICOWALL](http://www.axgig.com/images/13284039721878765185.jpg)
 <br/><br/>
  With this plugin installed, you could resize images on the fly.
-just define size and the way that you want to resize then it's done.
+just define a size and the way that you want to resize then it's done.
 it is perfect for wallpaper and stock photography websites.
 
 #### Features
@@ -9,7 +9,7 @@ it is perfect for wallpaper and stock photography websites.
 * Intelligent sizing - No image distortion!
 * Resize by exact width/height. (exact)
 * Auto determine - let the script determine how to handle it. (auto)
-* Resize, then crop, with exact size and no distortion. (crop)
+* Resize, then crop, with the exact size and no distortion. (crop)
 * Automatic download after resize.
 * Powerful shortcode.
 
@@ -46,5 +46,5 @@ Translations welcome! Translators name will be credited in WordPress repository 
 To translate the plugin:
 
 1. Fork the repository
-2. Translate strings with poEdit or anyother software you want.
+2. Translate strings with poEdit or any other software you want.
 3. Send a pull request
