@@ -32,7 +32,7 @@ You can expect it to work for the vast majority of your users, with some common-
 
 
 
-## Requirements:
+## Requirements
 * PHP >= 5.3 with GD extension
 * WordPress >= 3.8
 
