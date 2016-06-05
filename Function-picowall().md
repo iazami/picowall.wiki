@@ -14,16 +14,10 @@ this function will return an array of links to download resized images.
 
 * $id (Optional) (Default: null) -  if you use this function outside the loop then you have to define the id of post that you want to fetch photo from.
 
-## Examples
+## Example
 
 resize then crop the first one and then for other ones just resize to exact width/height.
 
 ```PHP
-
-<?php 
-
-picowall("800,600,crop|1920,1080|150,150", "exact");
-
-?>
-
+<?php picowall("800,600,crop|1920,1080|150,150", "exact"); ?>
 ```
