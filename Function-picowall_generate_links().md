@@ -19,5 +19,5 @@ this function will return the result of [picowall()](https://github.com/iazami/p
 resize then crop the first one and then for other ones just resize to exact width/height. then separate the results with a dash
 
 ```PHP
-<?php picowall_generate_links("800,600,crop|1920,1080|150,150", "exact"); ?>
+<?php picowall_generate_links("800,600,crop|1920,1080|150,150", "exact", "-"); ?>
 ```
