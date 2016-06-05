@@ -1,7 +1,7 @@
 ##Read In English
 * **picowall()**
 * **picowall_generate_links()**
-* **shortcode**
+* **[shortcode] (https://github.com/iazami/picowall/wiki/shortcode)**
 
 ##به فارسی بخوانید
 * **[picowall()](https://github.com/iazami/picowall/wiki/Function-picowall()-Persian)**
